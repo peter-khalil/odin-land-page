@@ -116,7 +116,7 @@ main {
 
 #sec01 {
 	width: 70%;
-	max-height: 50vh;
+	min-height: 50vh;
 	margin: 20px auto;
 	color: var(--color-dark-pri);
 
@@ -129,7 +129,9 @@ main {
 
 	.images {
 		display: flex;
-		justify-content: space-between;
+		justify-content: space-around;
+		align-content: center;
+		flex-wrap: wrap;
 		margin: auto;
 
 		div {
